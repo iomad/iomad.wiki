@@ -4,7 +4,7 @@ The following are features and changes that are actively planned for “near” 
 
 Iomad currently has a custom Dashboard in addition to Moodle's core dashboard. This is created during the installation process. In may ways this is superfluous. The plan is to simplify the Iomad administration functionality and integrate it into the standard Moodle Dashboard
 
-* Create a new block combining the current Iomad admin block with the reports block (all Iomad administration to be accessed via the same block). This will be broadly similar in appearance and functionality but will have more javascript functionality for a better user experience. The reports will be added to a new tab rather than having a separate block. 
+* Create a new block combining the current Iomad admin block with the reports block (all Iomad administration to be accessed via the same block). This will be broadly similar in appearance and functionality but will have more javascript functionality for a better user experience. The reports will be added to a new tab rather than having a separate block. (Issues [#875](https://github.com/iomad/iomad/issues/875)
 * Create upgrade scripts to add the new block to all users' Dashboards (it will only appear for users with appropriate capabilities) and completely remove the existing Iomad Dashboard
 * Remove the Iomad block that links to the Iomad Dashboard and the navigation link (in the Iomad theme).
 * Add the Iomad Dashboard block as a default block for new accounts (this is hardcoded in Moodlee unfortunately)

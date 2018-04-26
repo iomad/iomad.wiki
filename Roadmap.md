@@ -13,8 +13,8 @@ Iomad currently has a custom Dashboard in addition to Moodle's core dashboard. T
 # Update Iomad plugin's UI
 
 Many Iomad plugins were written some time ago and are not using current Moodle standards. Start the process to…
-Move to up-to-date renderers and mustache templates
 
+* Move to up-to-date renderers and mustache templates
 * Convert any javascript to AMD modules
 * Convert any YUI to JQuery
 * Convert any AJAX calls to use Moodle's core Ajax library. This also involves providing a web service for the server side of the ajax call. 
